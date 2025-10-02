@@ -4,7 +4,6 @@ import Footer from "./components/Footer";
 import Header from "./components/Header";
 import Hero from "./components/Hero";
 import HowItWorks from "./components/HowItWorks";
-import { Building } from "lucide-react";
 
 function App() {
   return (
@@ -20,13 +19,3 @@ function App() {
 }
 
 export default App;
-
-const links = [
-  {
-    title: "About Us",
-    subtitle: "Learn about our mission and values",
-    icon: <Building className="w-4 h-4" />,
-    link: "/about",
-  },
-  // ...and so on for other links...
-];
